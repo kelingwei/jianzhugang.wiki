@@ -25,8 +25,13 @@ DBPassword=password
  /etc/httpd/conf.d/zabbix.conf文件，修改时区
 php_value date.timezone Asia/shanghai
 # 注意：zabbix web配置中host名一定要与zabbix_agentd.conf 中Hostname一致
+修改配置文件
 /etc/zabbix/zabbix_agentd.conf
 Hostname=xxxx 
+# 配置zabbix server地址
+ServerActive=47.103.33.214
+# 配置zabbix server地址
+Server=47.103.33.214
 ```
 
 - 启动服务
